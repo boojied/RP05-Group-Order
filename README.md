@@ -1,5 +1,7 @@
 # Food Quest
 
+Group order (Scenario B)
+Players earn First Feast after 1 completed order, Snack Squad after 3 completed orders and Legendary Party after 5 completed orders.
 ## About
 
 Food Quest lets students plan a group food order, share delivery costs and earn badges for completed orders.
