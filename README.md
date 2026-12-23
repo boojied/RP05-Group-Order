@@ -16,7 +16,6 @@ This project checks group order limits and order status for people planning a sh
 
 ## Team
 
+- Rand Al-Rumaih: Product Owner
 - Areen Al-Oyaydi: Software Developer
-- Name pending: Product Owner
-- Name pending: QA Tester
-- Name pending: QA Engineer
+- Asayel Al-Fayez: QA Tester and QA Engineer
