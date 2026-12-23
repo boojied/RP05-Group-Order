@@ -1,12 +1,12 @@
 ## About
 
-This project checks group order limits and order status for people planning a shared order.
+Food Quest lets students plan a group food order, share delivery costs and earn badges for completed orders.
 
 ## How to use it
 
-1. Open Python in the project folder.
-2. Import the rules with `from rules import can_create, order_status`.
-3. Call `can_create(2, 100)` to check an order and `order_status(100)` to check its status.
+1. Open a terminal in the project folder and run `python quest.py`.
+2. Recruit members and add their contributions using the menu.
+3. Complete the order when it has 2 to 6 members and at least 100 SAR.
 
 ## How to add a change
 
