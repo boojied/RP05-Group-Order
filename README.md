@@ -1,6 +1,10 @@
+# Food Quest
+
 ## About
 
 Food Quest lets students plan a group food order, share delivery costs and earn badges for completed orders.
+
+Players earn First Feast after 1 order, Snack Squad after 3 and Legendary Party after 5.
 
 ## How to use it
 
