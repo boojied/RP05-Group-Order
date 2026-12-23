@@ -6,6 +6,7 @@ from rules import can_create, order_status
 LIMIT_CASES = [
     ((2, 100), True),  # TC1
     ((1, 100), False),  # TC2
+    ((6, 100), True),  # TC5
 ]
 
 # Inputs: total_sar. One input needs a comma after it, like (50,)
