@@ -10,6 +10,8 @@ LIMIT_CASES = [
 
 # Inputs: total_sar. One input needs a comma after it, like (50,)
 SPECIAL_CASES = [
+    ((99,), "on_hold"),  # TC3
+    ((100,), "ready"),  # TC4
 ]
 
 
