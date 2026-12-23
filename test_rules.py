@@ -4,6 +4,8 @@ from rules import can_create, order_status
 
 # Inputs: people, total_sar
 LIMIT_CASES = [
+    ((2, 100), True),  # TC1
+    ((1, 100), False),  # TC2
 ]
 
 # Inputs: total_sar. One input needs a comma after it, like (50,)
